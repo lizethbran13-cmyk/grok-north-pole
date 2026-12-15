@@ -46,11 +46,14 @@ const CX = [-150, -124, -98, -72, -46];
 CENTERS.forEach((c, i) => { c.x0 = CX[i]; c.x1 = CX[i] + 20; c.z0 = -178; c.z1 = -160; c.cx = CX[i] + 10; c.ceil = 6.0; c.rid = 'rtc' + c.sector; });
 // ================================================================== #44 North Pole Event Center (santaupdate.com North Pole Events countdowns)
 // Reindeer Games: countdown target Oct 13 (games "typically run about five days"). Halloween Party: Oct 31. Thanksgiving Day Elf Parade: Nov 26.
+// Santa Chats about Important Elves: Sunday Dec 13 (santaupdate.com/2026/12/12/busy-weekend-in-chat/ and
+// santaupdate.com/2026/12/11/santa-and-mrs-claus-to-chat/). Elf jobs in the chat quiz come from santaupdate.com/elves/.
 // Christmas Day party: from the DLC idea (Dec 25).
 const EV0 = [
   { id: 'games', name: 'Annual Reindeer Games', icon: '🦌', start: '10-13', end: '10-17', where: 'the arena track', blurb: 'Speed races, flying obstacle courses, sleigh pulls, high jump contests and landing accuracy drills. Santa and Mrs. Claus attend as many events as they can.' },
   { id: 'halloween', name: 'North Pole Halloween Party', icon: '🎃', start: '10-31', end: '10-31', where: 'the Event Center', blurb: 'Home of the World\'s Craziest Costume Contest and the annual food fight. Music, dancing, food and candy for everyone.' },
   { id: 'parade', name: 'Thanksgiving Day Elf Parade', icon: '🎈', start: '11-26', end: '11-26', where: 'around the arena', blurb: 'Tracker elves march in the Elf Parade with floats and bands.' },
+  { id: 'elfchat', name: 'Santa Chats about Important Elves', icon: '💬', start: '12-13', end: '12-13', where: 'the Events Center stage screen', blurb: 'In Santa Chat, Santa talks about the Important Elves at the North Pole and how he works with them. An hour later, Santa and Mrs. Claus answer questions from believers together in North Pole Chat.' },
   { id: 'xmas', name: 'Christmas Day Party', icon: '🎄', start: '12-25', end: '12-25', where: 'the Event Center', blurb: 'Santa is home from the big night! Cocoa, carols and presents for every elf.' },
 ];
 export const ONGOING = [['🎨 North Pole Art Contest', '09-15', '12-20', '"Making Christmas Merry". Show Santa how you see the North Pole getting ready.'], ['🧝 Visiting Elf sign-up', '08-13', '10-24', 'Sign up to get your Visiting Elf this year.']];
