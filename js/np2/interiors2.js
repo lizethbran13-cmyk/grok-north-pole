@@ -209,7 +209,7 @@ const RECIPES = {
     board(w, IX, 5.2, r.z0 + 0.4, 0, bannerText(), 12.4, 0.72, '#14532d', '#fef3c7');
     // Kringle TV screen on stage (Santa calls in from Chile before Thanksgiving)
     box(w, 'x', 0x111827, IX - 4.2, 2.2, r.z0 + 0.55, 3.6, 2.2, 0.12); box(w, 'l', 0x0c4a6e, IX - 4.2, 2.35, r.z0 + 0.62, 3.3, 1.9, 0.04, 0, 0.6);
-    board(w, IX - 4.2, 3.85, r.z0 + 0.7, 0, SANTA_AWAY ? '📺 LIVE FROM CHILE · SANTA' : EV.live && EV.feat.id === 'elfchat' ? '💬 SANTA CHAT · LIVE TODAY' : '📺 KRINGLE TV · NORTH POLE', 3.6, 0.38, '#0c4a6e', '#facc15');
+    board(w, IX - 4.2, innerHeight > innerWidth ? 2.62 : 3.85, r.z0 + 0.7, 0, SANTA_AWAY ? '📺 LIVE FROM CHILE · SANTA' : EV.live && EV.feat.id === 'elfchat' ? '💬 SANTA CHAT · LIVE TODAY' : '📺 KRINGLE TV · NORTH POLE', 3.6, 0.38, '#0c4a6e', '#facc15');
     o.screenAt = [IX - 4.2, 2.4, r.z0 + 0.7];
     // events bulletin on the side wall
     box(w, 'm', 0x14532d, r.x0 + 0.4, 1.2, IZ - 1, 0.12, 3.2, 3.6); board(w, r.x0 + 0.5, 4.0, IZ - 1, E, '📅 WHAT’S ON', 3.2, 0.4, '#14532d', '#fef3c7');
